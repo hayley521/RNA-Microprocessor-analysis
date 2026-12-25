@@ -1,0 +1,22 @@
+[
+  {
+    "assay": "mature",
+    "original_reference": "/wanglab1/gangx/data/LYW/ref/mature_mmu_spike_UT.fa",
+    "sha256": "f1d26cef25c21e849fc7d6d49ab7c9fad77cf1a67a192696119506ec74107ea4",
+    "original_records": 1981,
+    "feature_groups": 1966,
+    "unique_reference_sequences": 1966,
+    "grouping_rules": "mature: identical full sequence; small: same gene ID, identical full sequence, or same-strand same-biotype >=90% overlap of shorter genomic window plus exact sequence containment; distinct groups receive equal fractional read support regardless of number of annotations",
+    "repository_file": "references/mature_mmu_spike_UT.fa"
+  },
+  {
+    "assay": "small",
+    "original_reference": "/wanglab1/gangx/data/LYW/ref/Mus_musculus.GRCm38.small.ncRNA.fa",
+    "sha256": "dcd4145a5c1e5e6e93c4c34dc0f7fae41ea4e9972a0e10f8b224af46ba8744d5",
+    "original_records": 6278,
+    "feature_groups": 5684,
+    "unique_reference_sequences": 5716,
+    "grouping_rules": "mature: identical full sequence; small: same gene ID, identical full sequence, or same-strand same-biotype >=90% overlap of shorter genomic window plus exact sequence containment; distinct groups receive equal fractional read support regardless of number of annotations",
+    "repository_file": "references/Mus_musculus.GRCm38.small.ncRNA.fa"
+  }
+]

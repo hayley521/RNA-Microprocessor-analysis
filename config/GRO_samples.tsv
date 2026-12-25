@@ -1,0 +1,17 @@
+sample_id	target	group	time_h	replicate	bam
+G0-1	DGCR8	G	0	1	/home/xiegang/data/WKW/250211/align/G0_G0-1_Aligned.sorted.bam
+G0-2	DGCR8	G	0	2	/home/xiegang/data/WKW/250211/align/G0_G0-2_Aligned.sorted.bam
+G4-1	DGCR8	G	4	1	/home/xiegang/data/WKW/250211/align/G4_G4-1_Aligned.sorted.bam
+G4-2	DGCR8	G	4	2	/home/xiegang/data/WKW/250211/align/G4_G4-2_Aligned.sorted.bam
+G8-1	DGCR8	G	8	1	/home/xiegang/data/WKW/250211/align/G8-1_Aligned.sorted.bam
+G8-2	DGCR8	G	8	2	/home/xiegang/data/WKW/250211/align/G8-2_Aligned.sorted.bam
+G12-1	DGCR8	G	12	1	/home/xiegang/data/WKW/250211/align/G12-1_Aligned.sorted.bam
+G12-2	DGCR8	G	12	2	/home/xiegang/data/WKW/250211/align/G12-2_Aligned.sorted.bam
+R0-1	DROSHA	R	0	1	/home/xiegang/data/WKW/250224/align/R0-1_Aligned.sorted.bam
+R0-2	DROSHA	R	0	2	/home/xiegang/data/WKW/250224/align/R0-4-2_R0-2_Aligned.sorted.bam
+R4-1	DROSHA	R	4	1	/home/xiegang/data/WKW/250224/align/R4-1_Aligned.sorted.bam
+R4-2	DROSHA	R	4	2	/home/xiegang/data/WKW/250224/align/R0-4-2_R4-2_Aligned.sorted.bam
+R8-1	DROSHA	R	8	1	/home/xiegang/data/WKW/250224/align/R8_R8-1_Aligned.sorted.bam
+R8-2	DROSHA	R	8	2	/home/xiegang/data/WKW/250224/align/R8_R8-2_Aligned.sorted.bam
+R12-1	DROSHA	R	12	1	/home/xiegang/data/WKW/250224/align/R12_R12-1_Aligned.sorted.bam
+R12-2	DROSHA	R	12	2	/home/xiegang/data/WKW/250224/align/R12_R12-2_Aligned.sorted.bam
